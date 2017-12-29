@@ -43,4 +43,4 @@ As you may have seen, the `paginator` helper function receives some options that
 - previousContent: this is the content of the prev link (defaults &laquo;)
 - showNext: if it should show next link (defaults true)
 - nextContent: this is the content of the next link (defaults &raquo;)
-- wingLength: [TODO] (defaults to 5)
+- wingLength: this is the number of pages to be shown in the paginator (defaults to 5)
