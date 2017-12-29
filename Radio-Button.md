@@ -21,7 +21,7 @@ You can easily change the label content with
 That produces:
 
 ```html
-  <label>
-    <input class=" form-control" name="MyDrink" type="radio" checked /> Water
-  </label>
+<label>
+  <input class=" form-control" name="MyDrink" type="radio" checked /> Water
+</label>
 ```
