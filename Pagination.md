@@ -1,1 +1,3 @@
+```erb
 <%= paginator(pagination) %>
+```
