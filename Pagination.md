@@ -4,7 +4,7 @@ Tags provides a pagination tag that can be used within buffalo plush templates, 
 func(pagination *pop.Paginator, opts map[string]interface{}, help plush.HelperContext) (template.HTML, error) {
 ``` 
 
-Usually the `*pop.Paginator` is built on the controller based on parameters passed in the context by using the PaginateFromParams pop method and using the pop.Paginator inside the query.
+Usually the `*pop.Paginator` is built within your buffalo action based on parameters passed in the context by calling `PaginateFromParams` pop's connection method and using the `pop.Paginator` from inside the resulting query, this will apply pagination from the params as well as set the instance of `pop.Paginator` we need for the view.
 
 ```go
 q := tx.PaginateFromParams(c.Params())
