@@ -1,18 +1,18 @@
 To build your `<select>` tags inside forms Tags provide 3 convenient ways to add your `<select>` options: `form.SelectOptions`, `map[string]interface{}` or `[]string`, all of them by passing an `options` field into the `form.SelectTag` options like:
 
 ```erb
-<%= f.SelectTag("TalkFormatID", {options: talkFormats}) %>
+<%= f.SelectTag({name: "TalkFormatID", options: talkFormats}) %>
 ```
 or
 
 ```erb
-<%= f.SelectTag("TalkFormatID", {options: ["one", "two"]}) %>
+<%= f.SelectTag({name: "TalkFormatID", options: ["one", "two"]}) %>
 ```
 
 Which will use the same value for the `value` attribute and the body of the option, or:
 
 ```erb
-<%= f.SelectTag("TalkFormatID", {options: {"one": 1, "two": 2}}) %>
+<%= f.SelectTag({name: "TalkFormatID", options: {"one": 1, "two": 2}}) %>
 ```
 
 Which (given the Plush power) allows us to define the options map inside the view.
@@ -44,7 +44,7 @@ This interface is also known by the `value` attribute:
 Tags will add the `selected` attribute to the option that has the same value than the one it receives on the `value` option of the `form.SelectTag`, so you don't have to look for the option that has equal value than the selected one manually, p.e:
 
 ```erb
-<%= f.SelectTag("TalkFormatID", {options: {"one": 1, "two": 2}, value: 2}) %>
+<%= f.SelectTag({name: "TalkFormatID", options: {"one": 1, "two": 2}, value: 2}) %>
 ```
 
 Produces:
@@ -59,8 +59,8 @@ Produces:
 </div>
 ```
 
-And similary with the form.SelectOptions slice:
+And similarly with the `form.SelectOptions` slice:
 
 ```erb
-<%= f.SelectTag("TalkFormatID", {options: talkFormats, value: 2}) %>
+<%= f.SelectTag({name: "TalkFormatID", options: talkFormats, value: 2}) %>
 ```
