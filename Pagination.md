@@ -1,5 +1,39 @@
-In the template:
+Tags provides a pagination tag that can be used within buffalo plush templates, buffalo ships with a plush helper called `paginator`, which signature is as follow:
+
+```go
+func(pagination *pop.Paginator, opts map[string]interface{}, help plush.HelperContext) (template.HTML, error) {
+``` 
+
+Usually the `*pop.Paginator` is built on the controller based on parameters passed in the context by using the PaginateFromParams pop method and using the pop.Paginator inside the query.
+
+```go
+q := tx.PaginateFromParams(c.Params())
+c.Set("paginator", q.Paginator)
+```
+
+And then used in the view by calling the helper we mentioned in the following way:
 
 ```erb
 <%= paginator(pagination) %>
 ```
+
+This will produce page numbers based on the query results as well as next/prev links as in the following:
+
+```html
+<ul class=" pagination">
+   <li class="disabled"><span>«</span></li>
+   <li class="active"><a href="/movements?page=1">1</a></li>
+   <li><a href="/movements?page=2">2</a></li>
+   <li><a href="/movements?page=3">3</a></li>
+   <li><a href="/movements?page=4">4</a></li>
+   <li><a href="/movements?page=5">5</a></li>
+   <li class="disabled"><a>...</a></li>
+   <li><a href="/movements?page=43">43</a></li>
+   <li><a href="/movements?page=2">»</a></li>
+</ul>
+```
+
+### Options
+
+As you may have seen, the `paginator` helper function receives some options that will allow you to configure the way the pagination is generated.
+
