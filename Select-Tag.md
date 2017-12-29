@@ -36,7 +36,7 @@ By implementing this interface tags will call `SelectValue` and `SelectLabel` to
 This interface is also known by the `value` attribute:
 
 ```erb
-<%= f.SelectTag({name: "Soda", value: mySoda, options: selectableSodaList}) %>
+<%= f.SelectTag({name: "Talk", value: myTalk, options: selectableTalksList}) %>
 ```
 
 #### Selected
