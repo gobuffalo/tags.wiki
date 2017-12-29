@@ -1,1 +1,1 @@
-TODO!
+The `tags` package provides a specific version to be used with [Bootstrap](https://getbootstrap.com/docs/3.3).
