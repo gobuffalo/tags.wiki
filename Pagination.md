@@ -1,1 +1,1 @@
-TODO!
+<%= paginator(pagination) %>
