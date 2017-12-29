@@ -1,4 +1,4 @@
-Tags provide a convenient way to build an HTML <input> element with type="checkbox":
+Tags provide a convenient way to build an HTML <input> element with `type="checkbox"`:
 
 ```erb
 <%= f.CheckboxTag("IsPublic") %>
