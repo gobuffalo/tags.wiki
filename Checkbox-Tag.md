@@ -1,7 +1,7 @@
 Tags provide a convenient way to build an HTML <input> element with `type="checkbox"`:
 
 ```erb
-<%= f.CheckboxTag("IsPublic") %>
+<%= f.CheckboxTag({name: "IsPublic"}) %>
 ```
 
 That produces:
@@ -18,7 +18,7 @@ That produces:
 You can easily change the label content with
 
 ```erb
-<%= f.CheckboxTag("IsPublic", {label: " Is the talk public?"}) %>
+<%= f.CheckboxTag({name: "IsPublic", label: " Is the talk public?"}) %>
 ```
 
 That produces:
