@@ -37,3 +37,9 @@ This will produce page numbers based on the query results as well as next/prev l
 
 As you may have seen, the `paginator` helper function receives some options that will allow you to configure the way the pagination is generated.
 
+- path: This is the base path for the paginator (defaults at current path).
+- class: Class that should be added to the ul containing the pagination, this ul will also be added the `pagination` class from bootstrap.(defaults pagination)
+- showPrev: if it should show prev link (defaults true)
+- previousContent: this is the content of the prev link (defaults &laquo;)
+- showNext: if it should show next link (defaults true)
+- nextContent: this is the content of the next link (defaults &raquo;)
