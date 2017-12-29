@@ -7,11 +7,9 @@ Tags provide a convenient way to build an HTML <input> element with `type="radio
 That produces:
 
 ```html
-<div class="form-group">
-  <label>
-    <input class=" form-control" name="MyDrink" type="radio" checked />
-  </label>
-</div>
+<label>
+  <input class=" form-control" name="MyDrink" type="radio" checked />
+</label>
 ```
 
 You can easily change the label content with
@@ -23,10 +21,7 @@ You can easily change the label content with
 That produces:
 
 ```html
-<div class="form-group">
-  <label> Water</label>
   <label>
-    <input class=" form-control" name="MyDrink" type="radio" checked /> 
+    <input class=" form-control" name="MyDrink" type="radio" checked /> Water
   </label>
-</div>
 ```
