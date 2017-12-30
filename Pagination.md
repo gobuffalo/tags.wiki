@@ -1,4 +1,4 @@
-Tags provides a pagination tag that can be used within buffalo plush templates, buffalo ships with a plush helper called `paginator`, which signature is as follow:
+Tags provides a pagination tag that can be used within buffalo plush templates. Buffalo ships with a plush helper called `paginator`, which signature is as follow:
 
 ```go
 func(pagination *pop.Paginator, opts map[string]interface{}, help plush.HelperContext) (template.HTML, error) {
