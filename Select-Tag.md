@@ -1,4 +1,9 @@
-To build your `<select>` tags inside forms Tags provide 3 convenient ways to add your `<select>` options: `form.SelectOptions`, `map[string]interface{}` or `[]string`, all of them by passing an `options` field into the `form.SelectTag` options like:
+To build your `<select>` tags inside forms, Tags provides 3 convenient ways to add your `<select>` options: 
+* `form.SelectOptions`
+* `map[string]interface{}`
+* `[]string`
+
+all of them by passing an `options` field into the `form.SelectTag` options like:
 
 ```erb
 <%= f.SelectTag({name: "TalkFormatID", options: talkFormats}) %>
@@ -64,3 +69,38 @@ And similarly with the `form.SelectOptions` slice:
 ```erb
 <%= f.SelectTag({name: "TalkFormatID", options: talkFormats, value: 2}) %>
 ```
+
+#### Select multiple (since v1.9.0)
+
+The `multiple` option allows you to handle `<select multiple>` tags.
+
+```erb
+<%= f.SelectTag({name: "TalkFormatID", options: [1, 2, 3], value: 2, multiple: true}) %>
+```
+
+gives:
+
+```html
+<select multiple name="TalkFormatID">
+  <option value="1">1</option>
+  <option value="2" selected>2</option>
+  <option value="3">3</option>
+</select>
+```
+
+To select more than one value:
+
+```erb
+<%= f.SelectTag({name: "TalkFormatID", options: [1, 2, 3], value: [1, 3], multiple: true}) %>
+```
+
+gives:
+
+```html
+<select multiple name="TalkFormatID">
+  <option value="1">1</option>
+  <option value="2" selected>2</option>
+  <option value="3" selected>3</option>
+</select>
+```
+The `multiple` option is compatible with the `Selectable` interface, so if you provide a list of `Selectable` objects, it works the same way.
