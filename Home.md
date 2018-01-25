@@ -1,5 +1,8 @@
 Easily build HTML tags in Go! This package is especially useful when using [http://gobuffalo.io](http://gobuffalo.io).
 
+## Wiki Contents
+
+
 ## Quick example
 
 So given this template:
