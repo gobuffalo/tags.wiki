@@ -2,6 +2,15 @@ Easily build HTML tags in Go! This package is especially useful when using [http
 
 ## Wiki Contents
 
+This wiki will guide you through how to use Tags and the tags that it provides.
+
+* form Helper
+* form_for Helper
+* Checkbox Tag
+* Bootstrap version
+* Pagination
+* Radio Button
+* Select Tag
 
 ## Quick example
 
