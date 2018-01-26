@@ -41,6 +41,8 @@ Tags provides a set of available tag functions, some of them nested the rest can
 * [form_for](/gobuffalo/tags/wiki/FormFor)
 * [pagination](/gobuffalo/tags/wiki/Pagination)
 
+One common question is the difference between `Form` and `FormFor`, you can find details [in here](/gobuffalo/tags/wiki/FormFormFor)
+
 ### Bootstrap
 
 In case you use Bootstrap, tags has you covered, form tags generation is covered by the bootstrap package here, you can use the bootstrap version of Form and FormFor and you're all-set.

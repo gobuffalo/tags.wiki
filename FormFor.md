@@ -105,22 +105,3 @@ you will get output similar to this:
   </div>
 </form>
 ```
-
-### FormFor vs Form
-
-It is different than `form.Form` in the sense that FormFor is made to build forms when you have a model for it, causing the signature of their methods is different, p.e:
-
-(FormFor) f.InputTag:
-
-```erb
-<%= form_for( talk, {action:"/talks", method: "PUT"}) { %>
-...
-<%= f.InputTag("Title") %>
-```
-
-(Form) f.InputTag
-```erb
-<%= form({action:"/talks/"+talk.ID, method: "PUT"}) { %>
-...
-<%= f.InputTag({name:"Title", value: talk.Title }) %>
-```
