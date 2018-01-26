@@ -33,7 +33,7 @@ Tags provides a set of available tag functions, some of them nested the rest can
 * [JavascriptTag](/gobuffalo/tags/wiki/Misc)
 
 
-### Buffalo Available Helpers
+### Buffalo Available Helpers
 
 [Buffalo](gobuffalo/buffalo) ships with 3 helpers:
 
