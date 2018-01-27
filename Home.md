@@ -20,13 +20,13 @@ Tags provides a set of available tag functions, some of them nested the rest can
   * [CheckboxTag](/gobuffalo/tags/wiki/Checkbox-Tag)
   * [Label](/gobuffalo/tags/wiki/Label)
   * [InputTag](/gobuffalo/tags/wiki/InputTag)
-  * FileTag
-  * HiddenTag
-  * DateTimeTag
+  * [FileTag](/gobuffalo/tags/wiki/FileTag)
+  * [HiddenTag](/gobuffalo/tags/wiki/HiddenTag)
+  * [DateTimeTag](/gobuffalo/tags/wiki/DateTimeTag)
   * [RadioButton](/gobuffalo/tags/wiki/Radio-Button)
   * [SelectTag](/gobuffalo/tags/wiki/Select-Tag)
-  * TextArea
-  * SubmitTag
+  * [TextArea](/gobuffalo/tags/wiki/TextArea)
+  * [SubmitTag](/gobuffalo/tags/wiki/SubmitTag)
 * [FormFor](/gobuffalo/tags/wiki/FormFor)
 * [Pagination](/gobuffalo/tags/wiki/Pagination)
 * [StylesheetTag](/gobuffalo/tags/wiki/Misc)
