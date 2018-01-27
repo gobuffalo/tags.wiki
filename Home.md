@@ -18,8 +18,8 @@ Tags provides a set of available tag functions, some of them nested the rest can
 
 * [Form](/gobuffalo/tags/wiki/Form)
   * [CheckboxTag](/gobuffalo/tags/wiki/Checkbox-Tag)
-  * Label
-  * InputTag
+  * [Label](/gobuffalo/tags/wiki/Label)
+  * [InputTag](/gobuffalo/tags/wiki/InputTag)
   * FileTag
   * HiddenTag
   * DateTimeTag
