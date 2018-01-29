@@ -1,5 +1,3 @@
-## Label
-
 Label allows to create label tags into forms.
 
 ```erb

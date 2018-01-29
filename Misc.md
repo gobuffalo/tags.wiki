@@ -1,5 +1,3 @@
-## Misc Tags
-
 Tags provides other tags that can be useful when building html outside the form context:
 
 ### StylesheetTag

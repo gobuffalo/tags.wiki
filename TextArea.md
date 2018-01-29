@@ -1,5 +1,3 @@
-## TextArea
-
 TextArea allows to generate \<textarea> tags, it can be used with form and form_for, as usual it receives a set of options to setup this textarea field.
 
 TextArea can be user with `form` and `form_for`, with form:

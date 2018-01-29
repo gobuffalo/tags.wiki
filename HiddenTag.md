@@ -1,5 +1,3 @@
-## Hidden Tag
-
 HiddenTag is useful when adding hidden fields into your `form` or `form_for`. Usage is as follows:
 
 ```erb
