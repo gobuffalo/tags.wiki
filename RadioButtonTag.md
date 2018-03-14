@@ -1,7 +1,7 @@
-Tags provide a convenient way to build an HTML <input> element with `type="radio"`:
+Tags provides a convenient way to build an HTML <input> element with `type="radio"`:
 
 ```erb
-<%= f.RadioButton({name: "MyDrink"}) %>
+<%= f.RadioButtonTag({name: "MyDrink"}) %>
 ```
 
 That produces:
@@ -15,7 +15,7 @@ That produces:
 You can easily change the label content with
 
 ```erb
-<%= f.RadioButton({name: "MyDrink", label: " Water"}) %>
+<%= f.RadioButtonTag({name: "MyDrink", label: " Water"}) %>
 ```
 
 That produces:
