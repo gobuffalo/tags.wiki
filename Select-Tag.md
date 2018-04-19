@@ -2,6 +2,7 @@ To build your `<select>` tags inside forms, Tags provides 3 convenient ways to a
 * `form.SelectOptions`
 * `map[string]interface{}`
 * `[]string`
+* `[]map[string]interface{}`
 
 all of them by passing an `options` field into the `form.SelectTag` options like:
 
@@ -27,6 +28,17 @@ Which will use the same value for the `value` attribute and the body of the opti
 ```
 
 Which (given the Plush power) allows us to define the options map inside the view.
+
+Sometimes you want to preserve the order of your options, one option is to pass a list of maps in the options map, in that case for each map tags will use the first key/value as the options value/label. for example:
+
+```erb
+<%= f.SelectTag({name: "Language", options: [{"None": 1},{"Arabic": 6145},{"Chinese": 2052},{"English": 2057}, {"French": 1036},{"German": 1031}, {"Hindi": 1081}, {"Japanese": 1041}, {"Portuguese": 2070}, {"Russian": 1049}, {"Spanish": 1034}]}) %>
+
+//Or with form_for
+
+<%= f.SelectTag("Language", { {"None": 1},{"Arabic": 6145},{"Chinese": 2052},{"English": 2057}, {"French": 1036},{"German": 1031}, {"Hindi": 1081}, {"Japanese": 1041}, {"Portuguese": 2070}, {"Russian": 1049}, {"Spanish": 1034}]}) %>
+```
+
 
 #### Selectable Interface
 
